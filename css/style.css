@@ -1,5 +1,160 @@
 h4{
-    color: crimson;
+    color: coral;
     background-color: black;
     font-size: 50px;
 }
+h4{
+    color:brown;
+    background-color: aliceblue;
+    font-size: 40px;
+}
+.heading6{
+    font-size:50px;
+    color:blue;
+    background-color: blanchedalmond;
+}
+.heading5{
+        font: 50px;
+        color:black;
+        background-color: beige;
+    }
+    #heading5{
+        font: 50px;
+        color:black;
+        background-color:paleturquoise;
+    }
+    #heading2{
+        font: 50px;
+        color:black;
+        background-color: yellowgreen;
+    }
+    .heading2{
+       font: 50px;
+        color: white;
+        background-color: green; 
+    }
+    .heading1{
+      font: 50px;
+        color: white;
+        background-color: red;   
+    }
+
+    /* Text Formatting */
+    .t_transform_uppercase{
+        text-transform: uppercase;
+    }
+    .t_transform_lowercase{
+        text-transform: lowercase;
+    }
+    .t_transform_capitalize{
+        text-transform: capitalize;
+    }
+    .t_decor_underline{
+        text-decoration: underline;
+    }
+    .t_decor_overline{
+        text-decoration: overline;
+    }  
+    .t_decor_linethrough{
+        text-decoration: line-through;
+    }
+    .t_decor_all{
+        text-decoration: underline overline line-through;
+    }
+    .t_align_l{
+        text-align: left;
+    }
+        .t_align_c{
+            text-align: center;
+        }
+        .t_align_r{
+            text-align: right;
+        }
+        .t_shadow{
+            font-size: 60px;
+            color: brown;
+            text-shadow: 2px 4px 0px black;
+        }
+        .word_space{
+            word-spacing: 50px;
+        }
+        .letter_space{
+            letter-spacing: 20px;
+        }
+        .text_indent{
+            text-indent: 100px;
+        }
+        .line_height{
+            line-height: 25px;
+        }
+
+    /* Font Formatting */
+    .f_family1{
+        font-family: cursive;
+    }
+        .f_family2{
+            font-family: fantasy;
+        }
+        .f_family3{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        .f_family4{
+            font-family: monospace;
+        }
+        .font_weight{
+            font-weight: 900;
+            font-size: 40px;
+            font-style: italic;
+            font-variant: small-caps;
+        }
+    
+    /* Shadow Formatting */
+    .t_shadow{
+            text-shadow: 2px 8px 7px red;
+            color: brown;
+            font-size: 30px;
+            text-align: center;
+        }
+        .b_shadow{
+            width: 400px;
+            box-shadow: 6px 7px 8px grey;
+        }
+        .b_shadow2{
+            width: 400px;
+            box-shadow: 9px 10px 20px goldenrod;
+        }
+    .d_shadow1{
+        width: 500px;
+        filter: drop-shadow(5px 6px 7px goldenrod);
+    }
+    .d_shadow2{
+        width: 400px;
+        filter: drop-shadow(5px 6px 7px gold);
+    }
+
+    /* Border Properties */
+    .b_prop1{
+        border: 20px solid green;
+        border-top-color: green;
+        border-right-color: orangered;
+        border-bottom-color: green;
+        border-left-color: orangered;
+        /* border radius */
+        /* border: top-left top-right bottom-left bottom-right; */
+        border-radius: 100px 200px 100px 200px;
+    }
+    .b_prop2{
+        border: 20px dotted green;
+    }
+    .b_prop3{
+        border: 20px dashed green;
+    }
+    .b_prop4{
+        border: 20px outset green;
+    }
+    .b_prop5{
+        border: 20px groove green;
+    }
+    .b_prop6{
+        border: 20px inset green;
+    }
