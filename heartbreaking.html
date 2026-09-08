@@ -1,0 +1,430 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>3D Portfolio Card</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            overflow: hidden;
+
+            font-family: Arial, sans-serif;
+
+            background:
+                radial-gradient(circle at 20% 20%, #6c3cff55, transparent 30%),
+                radial-gradient(circle at 80% 80%, #ff3c8755, transparent 30%),
+                #090912;
+        }
+
+
+        /* FLOATING ORBS */
+
+        .orb {
+            position: absolute;
+
+            border-radius: 50%;
+
+            filter: blur(5px);
+
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .orb1 {
+            width: 150px;
+            height: 150px;
+
+            background: #7b4dff;
+
+            top: 10%;
+            left: 15%;
+        }
+
+        .orb2 {
+            width: 120px;
+            height: 120px;
+
+            background: #ff477e;
+
+            bottom: 15%;
+            right: 15%;
+
+            animation-delay: 2s;
+        }
+
+        @keyframes float {
+
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-30px);
+            }
+
+        }
+
+
+        /* CARD CONTAINER */
+
+        .card-container {
+            perspective: 1200px;
+        }
+
+
+        /* CARD */
+
+        .card {
+            position: relative;
+
+            width: 360px;
+            min-height: 470px;
+
+            padding: 35px;
+
+            text-align: center;
+
+            border-radius: 25px;
+
+            background: rgba(255,255,255,0.08);
+
+            border: 1px solid rgba(255,255,255,0.2);
+
+            backdrop-filter: blur(20px);
+
+            box-shadow:
+                0 25px 60px rgba(0,0,0,0.5),
+                inset 0 0 30px rgba(255,255,255,0.05);
+
+            transform-style: preserve-3d;
+
+            transition: transform 0.5s ease;
+
+            overflow: hidden;
+        }
+
+
+        /* 3D HOVER */
+
+        .card:hover {
+            transform:
+                rotateX(8deg)
+                rotateY(-10deg)
+                translateY(-10px);
+        }
+
+
+        /* GLOWING BORDER */
+
+        .card::before {
+            content: "";
+
+            position: absolute;
+
+            inset: -3px;
+
+            border-radius: 27px;
+
+            background: linear-gradient(
+                45deg,
+                #ff477e,
+                #7b4dff,
+                #00d4ff,
+                #ff477e
+            );
+
+            background-size: 300% 300%;
+
+            animation: borderGlow 5s linear infinite;
+
+            z-index: -1;
+        }
+
+        @keyframes borderGlow {
+
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+
+        }
+
+
+        /* PROFILE IMAGE */
+
+        .profile {
+            width: 120px;
+            height: 120px;
+
+            margin: auto;
+
+            border-radius: 50%;
+
+            padding: 4px;
+
+            background: linear-gradient(
+                135deg,
+                #ff477e,
+                #7b4dff
+            );
+
+            transform: translateZ(50px);
+        }
+
+        .profile img {
+            width: 100%;
+            height: 100%;
+
+            border-radius: 50%;
+
+            object-fit: cover;
+
+            border: 4px solid #151520;
+        }
+
+
+        /* NAME */
+
+        h1 {
+            margin-top: 25px;
+
+            color: white;
+
+            font-size: 30px;
+
+            transform: translateZ(40px);
+        }
+
+        .role {
+            margin-top: 8px;
+
+            color: #ff8fab;
+
+            font-size: 15px;
+
+            letter-spacing: 2px;
+
+            transform: translateZ(35px);
+        }
+
+
+        /* DESCRIPTION */
+
+        .description {
+            margin-top: 20px;
+
+            color: #d6d6df;
+
+            font-size: 14px;
+
+            line-height: 1.6;
+
+            transform: translateZ(30px);
+        }
+
+
+        /* SKILLS */
+
+        .skills {
+            margin-top: 25px;
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 10px;
+
+            flex-wrap: wrap;
+
+            transform: translateZ(35px);
+        }
+
+        .skill {
+            padding: 8px 14px;
+
+            border-radius: 20px;
+
+            color: white;
+
+            font-size: 12px;
+
+            background: rgba(255,255,255,0.1);
+
+            border: 1px solid rgba(255,255,255,0.2);
+
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            background: rgba(255,255,255,0.2);
+
+            transform: translateY(-5px);
+        }
+
+
+        /* BUTTON */
+
+        .btn {
+            display: inline-block;
+
+            margin-top: 30px;
+
+            padding: 12px 28px;
+
+            border-radius: 25px;
+
+            text-decoration: none;
+
+            color: white;
+
+            background: linear-gradient(
+                135deg,
+                #ff477e,
+                #7b4dff
+            );
+
+            box-shadow:
+                0 10px 25px rgba(123,77,255,0.3);
+
+            transition: 0.3s;
+
+            transform: translateZ(40px);
+        }
+
+        .btn:hover {
+            transform:
+                translateZ(40px)
+                scale(1.08);
+
+            box-shadow:
+                0 15px 35px rgba(255,71,126,0.4);
+        }
+
+
+        /* HEART */
+
+        .heart {
+            position: absolute;
+
+            right: 25px;
+            top: 25px;
+
+            font-size: 20px;
+
+            animation: heartBeat 1.2s infinite;
+        }
+
+        @keyframes heartBeat {
+
+            0%, 100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.3);
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- Background -->
+
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+
+
+    <!-- Card -->
+
+    <div class="card-container">
+
+        <div class="card">
+
+            <div class="heart">❤️</div>
+
+
+            <!-- Profile -->
+
+            <div class="profile">
+
+                <img src="images/photo.jpeg" alt="Profile">
+
+            </div>
+
+
+            <!-- Details -->
+
+            <h1>Dnyaneshwari</h1>
+
+            <div class="role">
+                FULL STACK DEVELOPER
+            </div>
+
+
+            <p class="description">
+                I create beautiful, responsive and
+                interactive websites using modern
+                web technologies.
+            </p>
+
+
+            <!-- Skills -->
+
+            <div class="skills">
+
+                <span class="skill">HTML</span>
+
+                <span class="skill">CSS</span>
+
+                <span class="skill">JavaScript</span>
+
+                <span class="skill">Java</span>
+
+                <span class="skill">MySQL</span>
+
+            </div>
+
+
+            <!-- Button -->
+
+            <a href="#" class="btn">
+                View My Work →
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
+```

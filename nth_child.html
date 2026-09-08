@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul{
+            width:200px;
+            padding: 15px;
+            list-style-type: none;
+            font-weight: 900;
+        }
+        li{
+            padding: 10px;
+            border: 2px solid red;
+            margin-bottom: 5px;
+            border-radius: 10px;
+        }
+        li:nth-child(even){
+            background-color: cadetblue;
+        }
+        li:nth-child(odd){
+            background-color: black;
+            color: white;
+        }
+        li:first-child{
+            background-color: aqua;
+        }
+        li:last-child{
+            background-color:yellowgreen;
+        }
+        li:nth-child(4){
+            background-color: beige;
+        }
+        li:nth-child(2){
+            background-color:antiquewhite;
+        }
+    </style>
+</head>
+<body>
+    <!-- ul>li*8{item $} -->
+    <ul>
+        <li>item 1</li>
+        <li>item 2</li>
+        <li>item 3</li>
+        <li>item 4</li>
+        <li>item 5</li>
+        <li>item 6</li>
+        <li>item 7</li>
+        <li>item 8</li>
+
+    </ul>
+
+</body>
+</html>

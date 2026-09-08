@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dnyaneshwari Chavan | Full Stack Developer</title>
+    <style>
+        /* ==============================
+   RESET & BASIC
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #0f172a !important;
+    color: #e5e7eb !important;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+
+/* ==============================
+   NAVBAR
+============================== */
+
+.navbar {
+    background: #020617;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    border-bottom: 1px solid #1e293b;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: #94a3b8;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+
+/* ==============================
+   HERO
+============================== */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 70px 8%;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 720px;
+    z-index: 2;
+}
+
+.small-title {
+    /*color: #38bdf8;*/
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 6vw, 70px);
+    line-height: 1.05;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+.hero h1 span {
+    /*color: #38bdf8;*/
+}
+
+.hero h2 {
+    /*color: #cbd5e1;*/
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+.hero-text {
+    color: #94a3b8;
+    font-size: 17px;
+    max-width: 570px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 11px 22px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #38bdf8;
+    color: #020617;
+}
+
+.primary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.2);
+}
+
+.secondary-btn {
+    border: 1px solid #334155;
+    color: #e5e7eb;
+}
+
+.secondary-btn:hover {
+    border-color: #38bdf8;
+    color: #38bdf8;
+}
+
+
+/* HERO DECORATION */
+
+.hero-decoration {
+    width: 330px;
+    height: 330px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+.circle {
+    width: 280px;
+    height: 280px;
+
+    border: 1px solid #1e3a5f;
+    border-radius: 50%;
+
+    position: absolute;
+}
+
+.circle::before {
+    content: "";
+    width: 200px;
+    height: 200px;
+
+    border: 1px solid #1e293b;
+    border-radius: 50%;
+
+    position: absolute;
+    top: 40px;
+    left: 40px;
+}
+
+.code-box {
+    width: 125px;
+    height: 125px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #020617;
+    border: 1px solid #38bdf8;
+
+    border-radius: 10px;
+
+    /*color: #38bdf8;*/
+    font-size: 35px;
+
+    box-shadow: 0 0 35px rgba(56, 189, 248, 0.08);
+
+    z-index: 2;
+}
+
+
+/* ==============================
+   SECTIONS
+============================== */
+
+.section {
+    padding: 80px 8%;
+}
+
+.section-title {
+    margin-bottom: 40px;
+}
+
+.section-title p {
+    color: #38bdf8;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    font-weight: 650;
+}
+
+.section-title h2 span {
+    color: #38bdf8;
+}
+
+
+/* ==============================
+   ABOUT
+============================== */
+
+.about-content {
+    max-width: 850px;
+}
+
+.about-card {
+    background: #020617;
+    border: 1px solid #1e293b;
+    padding: 35px;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+}
+
+.about-card i {
+    color: #38bdf8;
+    font-size: 32px;
+}
+
+.about-card h3 {
+    margin: 15px 0;
+    font-size: 24px;
+}
+
+.about-card p {
+    color: #94a3b8;
+    margin-bottom: 15px;
+}
+
+
+/* ==============================
+   EDUCATION
+============================== */
+
+.education-section {
+    background: #0b1324;
+}
+
+.education-card {
+    max-width: 850px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 30px;
+
+    background: #020617;
+    border: 1px solid #1e293b;
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+}
+
+.education-icon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #1e293b;
+
+    border-radius: 8px;
+
+    color: #38bdf8;
+    font-size: 27px;
+}
+
+.education-year {
+    color: #38bdf8;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.education-card h3 {
+    font-size: 23px;
+    margin: 3px 0;
+}
+
+.education-card p {
+    color: #94a3b8;
+}
+
+
+/* ==============================
+   SKILLS
+============================== */
+
+.skills-container {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+}
+
+.skill-card {
+    background: #020617;
+    border: 1px solid #1e293b;
+
+    padding: 28px;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+}
+
+.skill-card > i {
+    color: #38bdf8;
+    font-size: 28px;
+}
+
+.skill-card h3 {
+    margin: 12px 0 18px;
+    font-size: 21px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-list span {
+    background: #1e293b;
+    padding: 7px 11px;
+
+    border-radius: 4px;
+
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+
+/* ==============================
+   PROJECT
+============================== */
+
+.projects-section {
+    background: #0b1324;
+}
+
+.project-card {
+    max-width: 1000px;
+
+    display: grid;
+    grid-template-columns: 42% 58%;
+
+    overflow: hidden;
+
+    background: #020617;
+    border: 1px solid #1e293b;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    border-color: #38bdf8;
+}
+
+.project-image {
+    min-height: 350px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #16243b,
+            #020617
+        );
+}
+
+.project-overlay {
+    width: 100px;
+    height: 100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #38bdf8;
+    border-radius: 50%;
+
+    color: #38bdf8;
+    font-size: 42px;
+}
+
+.project-info {
+    padding: 40px;
+}
+
+.project-number {
+    color: #38bdf8;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.project-info h3 {
+    font-size: 32px;
+    margin-top: 5px;
+}
+
+.project-info h4 {
+    color: #94a3b8;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+.project-info p {
+    color: #94a3b8;
+}
+
+.technology {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin: 22px 0;
+}
+
+.technology span {
+    background: #1e293b;
+    color: #cbd5e1;
+
+    padding: 7px 11px;
+
+    border-radius: 4px;
+
+    font-size: 12px;
+}
+
+.project-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.project-btn {
+    border: 1px solid #334155;
+
+    color: #cbd5e1;
+
+    padding: 9px 15px;
+
+    border-radius: 5px;
+
+    font-size: 13px;
+
+    transition: 0.3s;
+}
+
+.project-btn:hover {
+    color: #38bdf8;
+    border-color: #38bdf8;
+}
+
+
+/* ==============================
+   CERTIFICATES
+============================== */
+
+.certificate-container {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 18px;
+}
+
+.certificate-card {
+    background: #020617;
+    border: 1px solid #1e293b;
+
+    padding: 28px 20px;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.certificate-card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+}
+
+.certificate-card i {
+    color: #38bdf8;
+    font-size: 30px;
+}
+
+.certificate-card h3 {
+    font-size: 17px;
+    margin: 12px 0 5px;
+}
+
+.certificate-card p {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+
+/* ==============================
+   SOFT SKILLS
+============================== */
+
+.soft-section {
+    background: #0b1324;
+}
+
+.soft-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.soft-skills span {
+    background: #020617;
+
+    border: 1px solid #1e293b;
+
+    padding: 9px 16px;
+
+    border-radius: 5px;
+
+    color: #cbd5e1;
+
+    transition: 0.3s;
+}
+
+.soft-skills span:hover {
+    border-color: #38bdf8;
+    color: #38bdf8;
+}
+
+
+/* ==============================
+   CONTACT
+============================== */
+
+.contact-section {
+    text-align: center;
+}
+
+.contact-card {
+    max-width: 750px;
+
+    margin: auto;
+
+    padding: 45px;
+
+    background: #020617;
+
+    border: 1px solid #1e293b;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    border-color: #38bdf8;
+}
+
+.contact-card h3 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.contact-card > p {
+    color: #94a3b8;
+    margin-bottom: 22px;
+}
+
+.email-link {
+    color: #38bdf8;
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    font-weight: 600;
+}
+
+.social-links {
+    margin-top: 25px;
+
+    display: flex;
+    justify-content: center;
+
+    gap: 12px;
+}
+
+.social-links a {
+    border: 1px solid #1e293b;
+
+    padding: 9px 15px;
+
+    border-radius: 5px;
+
+    color: #cbd5e1;
+
+    font-size: 13px;
+
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: #38bdf8;
+    border-color: #38bdf8;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    background: #020617;
+
+    padding: 20px 0;
+
+    text-align: center;
+
+    color: #94a3b8;
+
+    border-top: 1px solid #1e293b;
+
+    font-size: 13px;
+}
+
+footer span {
+    color: #38bdf8;
+}
+
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 15px 5%;
+        height: auto;
+
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 70px 6%;
+
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .hero-text {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-decoration {
+        display: none;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .certificate-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .project-card {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn {
+        width: 180px;
+        text-align: center;
+    }
+
+    .education-card {
+        align-items: flex-start;
+    }
+
+    .certificate-container {
+        grid-template-columns: 1fr;
+    }
+
+    .project-info {
+        padding: 28px;
+    }
+
+    .project-info h3 {
+        font-size: 27px;
+    }
+
+    .social-links {
+        flex-wrap: wrap;
+    }
+}
+    </style>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">DNYANESHWARI<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="small-title">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>
+            
+                <span>Dnyaneshwari Parshuram Chavan</span>
+            </h1>
+
+            <h2>Full Stack Developer</h2>
+
+            <p class="hero-text">
+                Turning ideas into elegant, functional and
+                user-friendly digital experiences.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">
+                    View My Work
+                </a>
+
+                <a href="#contact" class="btn secondary-btn">
+                    Contact Me
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-decoration">
+            <div class="circle"></div>
+            <div class="code-box">
+                &lt;/&gt;
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+
+        <div class="section-title">
+            <p>GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-card">
+                <i class="bi bi-person-workspace"></i>
+
+                <h3>Who I Am</h3>
+
+                <p>
+                    I am a passionate and motivated B.Sc. Computer Science
+                    graduate with a strong interest in Full Stack Web Development.
+                    I enjoy creating modern, responsive and user-friendly websites.
+                </p>
+
+                <p>
+                    I continuously improve my technical skills by learning new
+                    technologies and building practical projects. I enjoy solving
+                    problems through code and transforming creative ideas into
+                    functional digital experiences.
+                </p>
+
+                <p>
+                    My goal is to build a successful career as a Full Stack
+                    Developer and contribute to innovative software projects.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION -->
+    <section id="education" class="section education-section">
+
+        <div class="section-title">
+            <p>MY ACADEMIC JOURNEY</p>
+            <h2>Education</h2>
+        </div>
+
+        <div class="education-card">
+
+            <div class="education-icon">
+                <i class="bi bi-mortarboard-fill"></i>
+            </div>
+
+            <div>
+                <span class="education-year">B.Sc. Computer Science</span>
+
+                <h3>Bachelor of Science</h3>
+
+                <p>
+                    Savitribai Phule Pune University, Pune
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+
+        <div class="section-title">
+            <p>WHAT I WORK WITH</p>
+            <h2>Technical <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-container">
+
+            <!-- FRONTEND -->
+            <div class="skill-card">
+
+                <i class="bi bi-code-slash"></i>
+
+                <h3>Frontend</h3>
+
+                <div class="skill-list">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>Bootstrap</span>
+                    <span>Responsive Design</span>
+                </div>
+
+            </div>
+
+
+            <!-- BACKEND -->
+            <div class="skill-card">
+
+                <i class="bi bi-server"></i>
+
+                <h3>Backend</h3>
+
+                <div class="skill-list">
+                    <span>Core Java</span>
+                    <span>Advanced Java</span>
+                    <span>JSP</span>
+                    <span>Servlets</span>
+                    <span>REST APIs</span>
+                </div>
+
+            </div>
+
+
+            <!-- DATABASE -->
+            <div class="skill-card">
+
+                <i class="bi bi-database"></i>
+
+                <h3>Database</h3>
+
+                <div class="skill-list">
+                    <span>MySQL</span>
+                    <span>SQL</span>
+                    <span>PL/SQL</span>
+                    <span>DBMS</span>
+                </div>
+
+            </div>
+
+
+            <!-- TOOLS -->
+            <div class="skill-card">
+
+                <i class="bi bi-tools"></i>
+
+                <h3>Tools & Others</h3>
+
+                <div class="skill-list">
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>VS Code</span>
+                    <span>OOP</span>
+                    <span>Problem Solving</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects-section">
+
+        <div class="section-title">
+            <p>MY RECENT WORK</p>
+            <h2>Featured <span>Project</span></h2>
+        </div>
+
+        <div class="project-card">
+
+            <div class="project-image">
+                <div class="project-overlay">
+                    <i class="bi bi-cup-hot-fill"></i>
+                </div>
+            </div>
+
+            <div class="project-info">
+
+                <span class="project-number">01</span>
+
+                <h3>Aurelia Caffè</h3>
+
+                <h4>Luxury Cafe Website</h4>
+
+                <p>
+                    A modern and elegant cafe website designed with a
+                    luxurious visual experience. The website focuses on
+                    attractive UI, responsive design, smooth navigation
+                    and an engaging presentation of the cafe.
+                </p>
+
+                <div class="technology">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>Bootstrap</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="#" class="project-btn">
+                        <i class="bi bi-eye"></i> Live Demo
+                    </a>
+
+                    <a href="#" class="project-btn">
+                        <i class="bi bi-github"></i> GitHub
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CERTIFICATES -->
+    <section id="certificates" class="section">
+
+        <div class="section-title">
+            <p>MY ACHIEVEMENTS</p>
+            <h2>Certificates</h2>
+        </div>
+
+        <div class="certificate-container">
+
+            <div class="certificate-card">
+                <i class="bi bi-award-fill"></i>
+                <h3>Web Development</h3>
+                <p>Web Development Certification</p>
+            </div>
+
+            <div class="certificate-card">
+                <i class="bi bi-filetype-java"></i>
+                <h3>Java / Advanced Java</h3>
+                <p>Java Technology Certification</p>
+            </div>
+
+            <div class="certificate-card">
+                <i class="bi bi-database-fill"></i>
+                <h3>SQL / MySQL</h3>
+                <p>Database & SQL Certification</p>
+            </div>
+
+            <div class="certificate-card">
+                <i class="bi bi-briefcase-fill"></i>
+                <h3>Internship</h3>
+                <p>Internship Certificate</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SOFT SKILLS -->
+    <section class="section soft-section">
+
+        <div class="section-title">
+            <p>BEYOND TECHNICAL SKILLS</p>
+            <h2>Soft <span>Skills</span></h2>
+        </div>
+
+        <div class="soft-skills">
+
+            <span>Communication</span>
+            <span>Teamwork</span>
+            <span>Problem Solving</span>
+            <span>Time Management</span>
+            <span>Creativity</span>
+            <span>Adaptability</span>
+            <span>Quick Learning</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+
+        <div class="section-title">
+            <p>LET'S CONNECT</p>
+            <h2>Contact <span>Me</span></h2>
+        </div>
+
+        <div class="contact-card">
+
+            <h3>Have a project in mind?</h3>
+
+            <p>
+                I would love to connect with you and discuss
+                new opportunities, projects and ideas.
+            </p>
+
+            <a href="mailto:dnyaneshwari5878@gmail.com"
+               class="email-link">
+
+                <i class="bi bi-envelope-fill"></i>
+                dnyaneshwari5878@gmail.com
+
+            </a>
+
+
+            <div class="social-links">
+
+                <!-- Replace # with your actual GitHub link -->
+                <a href="#" target="_blank">
+                    <i class="bi bi-github"></i>
+                    GitHub
+                </a>
+
+                <!-- Replace # with your actual LinkedIn link -->
+                <a href="#" target="_blank">
+                    <i class="bi bi-linkedin"></i>
+                    LinkedIn
+                </a>
+
+                <!-- Replace resume.pdf with your actual resume file -->
+                <a href="resume.pdf" download>
+                    <i class="bi bi-file-earmark-person-fill"></i>
+                    Resume
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Dnyaneshwari Parshuram Chavan.
+            All Rights Reserved.
+        </p>
+
+        <p>
+            Designed & Developed with <span>♥</span>
+        </p>
+
+    </footer>
+
+</body>
+</html>
